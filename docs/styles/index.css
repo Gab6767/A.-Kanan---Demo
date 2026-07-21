@@ -1,0 +1,8 @@
+.page-home .hero {
+  background: var(--green-dark);
+  color: #fff;
+}
+
+.page-home .hero-title span {
+  color: #fff2c0;
+}
